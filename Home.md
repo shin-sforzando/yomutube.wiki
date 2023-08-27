@@ -1,9 +1,5 @@
 # YomuTube
 
-## ユーザーストーリー（業務要件定義書）
+A service that watches YouTube on behalf of you.
 
-## システム概要書
-
-## 機能要件定義書
-
-## 非機能要件定義書
+あなたに代わって、YouTubeを視聴するサービス。
