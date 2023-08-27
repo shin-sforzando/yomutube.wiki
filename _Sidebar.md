@@ -1,1 +1,4 @@
-- Project: https://github.com/users/shin-sforzando/projects/6/
+- [Project](https://github.com/users/shin-sforzando/projects/6/)
+- [Commits](https://github.com/shin-sforzando/yomutube/graphs/commit-activity)
+- [Dependencies](https://github.com/shin-sforzando/yomutube/network/dependencies)
+- [Network](https://github.com/shin-sforzando/yomutube/network)
