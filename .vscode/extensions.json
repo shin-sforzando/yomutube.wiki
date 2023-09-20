@@ -4,6 +4,7 @@
         "editorconfig.editorconfig",
         "shd101wyy.markdown-preview-enhanced",
         "streetsidesoftware.code-spell-checker",
-        "yzhang.markdown-all-in-one"
+        "yzhang.markdown-all-in-one",
+        "bierner.markdown-mermaid"
     ]
 }
