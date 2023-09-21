@@ -79,3 +79,28 @@ TestDesign -.-> 10_テスト設計
 TestReport -.-> 11_テスト報告
 OperationManagement -.-> 12_運用マニュアル
 ```
+
+## 工程表
+
+```mermaid
+gantt
+  title 工程表
+  dateFormat YYYY-MM-DD
+  tickInterval 2week
+  
+  section 設計
+    要件定義 :2023-09-01, 9d
+    概要設計 :9d
+    詳細設計 :12d
+  section 開発
+    環境構築 :2023-10-01, 9d
+    バックエンド :18d
+    フロントエンド :18d
+  section テスト
+    結合テスト :2023-11-15, 9d
+    限定公開 :2023-12-01
+    修正対応 :2023-12-15
+  section 納品
+    納品準備 :2023-12-15, 7d
+    一般公開 :milestone, 2023-12-24
+```
