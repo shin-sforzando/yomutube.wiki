@@ -1,4 +1,4 @@
-# 体制表
+## 体制表
 
 ```mermaid
 graph TB
