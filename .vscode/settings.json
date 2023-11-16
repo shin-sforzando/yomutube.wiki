@@ -1,10 +1,15 @@
 {
-    "cSpell.words": [
-        "Firestore",
-        "gantt",
-        "jettel",
-        "maila",
-        "Pulumi",
-        "YomuTube"
-    ]
+  "markdownlint.config": {
+    "MD028": false,
+    "MD034": false,
+    "MD041": false
+  },
+  "cSpell.words": [
+    "Firestore",
+    "gantt",
+    "jettel",
+    "maila",
+    "Pulumi",
+    "YomuTube"
+  ]
 }
